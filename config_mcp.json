@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "inventory_analysis": {
+            "command": "python",
+            "args": ["server/analytics_server.py"]
+        },
+        "supplier_manager":{
+            "command": "python",
+            "args": ["server/supplier_management.py"]
+        }
+
+    }
+}

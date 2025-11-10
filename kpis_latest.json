@@ -1,0 +1,432 @@
+{
+  "timestamp": "2025-08-07T17:22:38.850918",
+  "data": {
+    "ACDelco": {
+      "Fill Rate": 127.27,
+      "Inventory Turnover": 439.61,
+      "Carrying Cost": 1879879.3,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "AEM": {
+      "Fill Rate": 128.57,
+      "Inventory Turnover": 563.18,
+      "Carrying Cost": 5022171.22,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Aisin": {
+      "Fill Rate": 129.51,
+      "Inventory Turnover": 301.98,
+      "Carrying Cost": 44825258.43,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Akebono": {
+      "Fill Rate": 126.15,
+      "Inventory Turnover": 631.68,
+      "Carrying Cost": 1527664.42,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "All Points": {
+      "Fill Rate": 141.51,
+      "Inventory Turnover": 342.84,
+      "Carrying Cost": 68226.34,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Allison": {
+      "Fill Rate": 147.17,
+      "Inventory Turnover": 344.69,
+      "Carrying Cost": 45760510.0,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Be Cool": {
+      "Fill Rate": 136.84,
+      "Inventory Turnover": 526.86,
+      "Carrying Cost": 7217304.96,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Beck Arnley": {
+      "Fill Rate": 142.0,
+      "Inventory Turnover": 486.73,
+      "Carrying Cost": 2079955.23,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Bilstein": {
+      "Fill Rate": 129.33,
+      "Inventory Turnover": 648.6,
+      "Carrying Cost": 5160516.35,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Bolt Depot": {
+      "Fill Rate": 150.0,
+      "Inventory Turnover": 317.73,
+      "Carrying Cost": 65364.44,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Bosch": {
+      "Fill Rate": 136.59,
+      "Inventory Turnover": 1566.78,
+      "Carrying Cost": 10972201.65,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Brembo": {
+      "Fill Rate": 124.49,
+      "Inventory Turnover": 455.52,
+      "Carrying Cost": 2036458.95,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Cardone": {
+      "Fill Rate": 133.33,
+      "Inventory Turnover": 460.24,
+      "Carrying Cost": 2502183.6,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Caterpillar": {
+      "Fill Rate": 127.12,
+      "Inventory Turnover": 331.15,
+      "Carrying Cost": 88105526.63,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Cummins": {
+      "Fill Rate": 152.0,
+      "Inventory Turnover": 326.22,
+      "Carrying Cost": 70858870.05,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "DeatschWerks": {
+      "Fill Rate": 153.06,
+      "Inventory Turnover": 457.81,
+      "Carrying Cost": 4147896.87,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Delco Remy": {
+      "Fill Rate": 134.0,
+      "Inventory Turnover": 786.98,
+      "Carrying Cost": 7802194.09,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Delphi": {
+      "Fill Rate": 132.26,
+      "Inventory Turnover": 583.39,
+      "Carrying Cost": 2063468.9,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Denso": {
+      "Fill Rate": 137.11,
+      "Inventory Turnover": 1458.83,
+      "Carrying Cost": 11164735.16,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Detroit Diesel": {
+      "Fill Rate": 138.89,
+      "Inventory Turnover": 370.24,
+      "Carrying Cost": 88258859.08,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "EBC": {
+      "Fill Rate": 127.42,
+      "Inventory Turnover": 522.92,
+      "Carrying Cost": 3504329.34,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Eagle": {
+      "Fill Rate": 136.36,
+      "Inventory Turnover": 367.85,
+      "Carrying Cost": 3101533.9,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Eaton Fuller": {
+      "Fill Rate": 135.29,
+      "Inventory Turnover": 254.17,
+      "Carrying Cost": 35552849.19,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Eibach": {
+      "Fill Rate": 134.62,
+      "Inventory Turnover": 404.41,
+      "Carrying Cost": 2464005.4,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Fastenal": {
+      "Fill Rate": 147.92,
+      "Inventory Turnover": 600.94,
+      "Carrying Cost": 66691.35,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Federal Mogul": {
+      "Fill Rate": 137.1,
+      "Inventory Turnover": 504.78,
+      "Carrying Cost": 2039975.32,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Flex-a-lite": {
+      "Fill Rate": 130.91,
+      "Inventory Turnover": 400.38,
+      "Carrying Cost": 6704479.39,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Fox Racing": {
+      "Fill Rate": 124.49,
+      "Inventory Turnover": 353.84,
+      "Carrying Cost": 3455748.0,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Gates": {
+      "Fill Rate": 135.0,
+      "Inventory Turnover": 568.21,
+      "Carrying Cost": 2655541.72,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Grainger": {
+      "Fill Rate": 138.78,
+      "Inventory Turnover": 278.41,
+      "Carrying Cost": 14866.86,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Griffin": {
+      "Fill Rate": 141.67,
+      "Inventory Turnover": 421.3,
+      "Carrying Cost": 7335080.88,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "H&R": {
+      "Fill Rate": 129.31,
+      "Inventory Turnover": 457.26,
+      "Carrying Cost": 2431813.13,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Hawk Performance": {
+      "Fill Rate": 144.68,
+      "Inventory Turnover": 492.19,
+      "Carrying Cost": 1169741.05,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Hitachi": {
+      "Fill Rate": 130.65,
+      "Inventory Turnover": 475.49,
+      "Carrying Cost": 3884463.39,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Holley": {
+      "Fill Rate": 148.0,
+      "Inventory Turnover": 509.55,
+      "Carrying Cost": 3722914.11,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Hyperco": {
+      "Fill Rate": 135.19,
+      "Inventory Turnover": 422.04,
+      "Carrying Cost": 3039095.55,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "KB Performance": {
+      "Fill Rate": 139.13,
+      "Inventory Turnover": 381.6,
+      "Carrying Cost": 1355041.25,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "KYB": {
+      "Fill Rate": 138.0,
+      "Inventory Turnover": 433.62,
+      "Carrying Cost": 4820588.5,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Lunati": {
+      "Fill Rate": 129.03,
+      "Inventory Turnover": 433.83,
+      "Carrying Cost": 3591120.48,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "MSC Industrial": {
+      "Fill Rate": 122.95,
+      "Inventory Turnover": 291.73,
+      "Carrying Cost": 10400.56,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Mahle": {
+      "Fill Rate": 141.3,
+      "Inventory Turnover": 414.78,
+      "Carrying Cost": 1383196.35,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Manley": {
+      "Fill Rate": 151.22,
+      "Inventory Turnover": 254.22,
+      "Carrying Cost": 2392296.58,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "McMaster-Carr": {
+      "Fill Rate": 138.26,
+      "Inventory Turnover": 692.39,
+      "Carrying Cost": 114424.15,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Mishimoto": {
+      "Fill Rate": 135.71,
+      "Inventory Turnover": 387.74,
+      "Carrying Cost": 6380741.81,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Monroe": {
+      "Fill Rate": 128.3,
+      "Inventory Turnover": 435.43,
+      "Carrying Cost": 3855187.05,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "PowerStop": {
+      "Fill Rate": 158.18,
+      "Inventory Turnover": 682.38,
+      "Carrying Cost": 4273187.4,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Raybestos": {
+      "Fill Rate": 140.43,
+      "Inventory Turnover": 536.27,
+      "Carrying Cost": 1188179.67,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Richmond Gear": {
+      "Fill Rate": 125.42,
+      "Inventory Turnover": 541.69,
+      "Carrying Cost": 10934595.04,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Ring Pinion": {
+      "Fill Rate": 135.09,
+      "Inventory Turnover": 546.19,
+      "Carrying Cost": 11832248.31,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Scat": {
+      "Fill Rate": 135.09,
+      "Inventory Turnover": 442.54,
+      "Carrying Cost": 3171133.54,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Sealed Power": {
+      "Fill Rate": 140.35,
+      "Inventory Turnover": 432.67,
+      "Carrying Cost": 1835965.84,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Siemens": {
+      "Fill Rate": 132.08,
+      "Inventory Turnover": 509.78,
+      "Carrying Cost": 1980218.01,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "StopTech": {
+      "Fill Rate": 136.73,
+      "Inventory Turnover": 541.18,
+      "Carrying Cost": 3253772.43,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Swift Springs": {
+      "Fill Rate": 120.31,
+      "Inventory Turnover": 480.85,
+      "Carrying Cost": 2383299.02,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "USA Standard": {
+      "Fill Rate": 136.54,
+      "Inventory Turnover": 510.74,
+      "Carrying Cost": 10757262.96,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Valeo": {
+      "Fill Rate": 137.74,
+      "Inventory Turnover": 514.18,
+      "Carrying Cost": 4283835.14,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Volvo": {
+      "Fill Rate": 133.33,
+      "Inventory Turnover": 364.32,
+      "Carrying Cost": 74017393.45,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Wagner": {
+      "Fill Rate": 132.2,
+      "Inventory Turnover": 527.09,
+      "Carrying Cost": 1772698.11,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Walbro": {
+      "Fill Rate": 132.73,
+      "Inventory Turnover": 400.17,
+      "Carrying Cost": 4130483.34,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "Yukon Gear": {
+      "Fill Rate": 130.91,
+      "Inventory Turnover": 525.34,
+      "Carrying Cost": 9339975.84,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    },
+    "ZF": {
+      "Fill Rate": 136.0,
+      "Inventory Turnover": 306.54,
+      "Carrying Cost": 40816667.12,
+      "Dead Stock Value": 0.0,
+      "Stock Accuracy": 100.0
+    }
+  }
+}

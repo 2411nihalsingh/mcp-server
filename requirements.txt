@@ -1,0 +1,7 @@
+fastmcp
+pandas
+numpy
+openpyxl
+dotenv
+langchain_groq
+mcp_use
